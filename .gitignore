@@ -1,0 +1,17 @@
+# New Python caches and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE and OS-local files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local logs and temporary output
+*.log
+*.tmp
+*.bak
+~$*

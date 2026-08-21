@@ -1,0 +1,2 @@
+# Preserve the exact migrated bytes across Windows, macOS, and Linux clones.
+* -text

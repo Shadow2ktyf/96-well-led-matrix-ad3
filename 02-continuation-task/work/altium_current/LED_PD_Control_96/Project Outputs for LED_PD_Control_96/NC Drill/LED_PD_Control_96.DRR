@@ -1,0 +1,20 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: LED_PD_Control_96.PcbDoc   5/7/2026  1:41:18 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : LED_PD_Control_96.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.254mm (10mil)                                           Round             96        PTH        371.01mm (14.61inch)
+T2      0.381mm (15mil)                                           Round             284       PTH        1986.26mm (78.20inch)
+T3      1.016mm (40mil)                                           Round             3         PTH        5.08mm (0.20inch)
+T4      1.02mm (40mil)                                            Round             20        PTH        121.96mm (4.80inch)
+T5      1.5mm (59mil)                                             Round             1         PTH        0.00mm (0.00inch)
+T6      1.7mm (67mil)                                             Round             4         PTH        15.24mm (0.60inch)
+T7      2.2mm (87mil)                                             Round             4         NPTH       371.28mm (14.62inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              412
+
+Total Processing Time (hh:mm:ss) : 00:00:00
