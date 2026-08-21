@@ -15,13 +15,15 @@ matrix controlled by a Digilent Analog Discovery 3 and MUX506 devices.
 - SDK 枚举已识别 Analog Discovery 3。
 - 迁移验证没有启用 V+/V−、W1/W2、DIO 或 LED pulse。
 - 最新一次硬件记录是控制线全低 preflight 通过；没有发出 LED pulse。
+- R21 实物规格已确认为 4.7 Ω、0402、1/16 W；300–400 mA 设计电流与 AD3 功率匹配分析已记录，但尚未进行首次点灯。
 
 在进行任何硬件操作前，必须先阅读：
 
 1. [`CURRENT_STATE.md`](CURRENT_STATE.md)
-2. [`01-original-task/outputs/96-Well-Plate-LED-Matrix/SESSION_HANDOFF_2026-08-17.md`](01-original-task/outputs/96-Well-Plate-LED-Matrix/SESSION_HANDOFF_2026-08-17.md)
-3. [`02-continuation-task/LED_BRINGUP_TEST_PLAN.md`](02-continuation-task/LED_BRINGUP_TEST_PLAN.md)
-4. [`AGENTS.md`](AGENTS.md)
+2. [`02-continuation-task/SESSION_HANDOFF_2026-08-21.md`](02-continuation-task/SESSION_HANDOFF_2026-08-21.md)
+3. [`01-original-task/outputs/96-Well-Plate-LED-Matrix/SESSION_HANDOFF_2026-08-17.md`](01-original-task/outputs/96-Well-Plate-LED-Matrix/SESSION_HANDOFF_2026-08-17.md)
+4. [`02-continuation-task/LED_BRINGUP_TEST_PLAN.md`](02-continuation-task/LED_BRINGUP_TEST_PLAN.md)
+5. [`AGENTS.md`](AGENTS.md)
 
 ## 在另一台电脑继续 / Continue on another computer
 
