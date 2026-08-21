@@ -82,12 +82,12 @@ exit /b %errorlevel%
 
 :diagnostic
 shift
-"%PYTHON_EXE%" %PYTHON_ARGS% "%CONTINUATION_DIR%\ad3_power_only_diagnostic.py" %*
+"%PYTHON_EXE%" %PYTHON_ARGS% "%CONTINUATION_DIR%\ad3_power_only_diagnostic.py" %1 %2 %3 %4 %5 %6 %7 %8 %9
 exit /b %errorlevel%
 
 :gate
 shift
-"%PYTHON_EXE%" %PYTHON_ARGS% "%CONTINUATION_DIR%\ad3_led_bringup_gate.py" %*
+"%PYTHON_EXE%" %PYTHON_ARGS% "%CONTINUATION_DIR%\ad3_led_bringup_gate.py" %1 %2 %3 %4 %5 %6 %7 %8 %9
 exit /b %errorlevel%
 
 :usage
